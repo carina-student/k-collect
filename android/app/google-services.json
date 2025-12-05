@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "137757570794",
+    "project_id": "k-collect-9c252",
+    "storage_bucket": "k-collect-9c252.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137757570794:android:ab1d89f7e11ee9df504993",
+        "android_client_info": {
+          "package_name": "com.example.k_collect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "137757570794-k4r9abs1pthore9lrgdhh5kkudosnd75.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrwIoEIjLKRTAmkNoONu-nPwG6Xz1l-Mk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "137757570794-k4r9abs1pthore9lrgdhh5kkudosnd75.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "137757570794-7epp305kfref896hehqnmhud6u0db1h0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.kCollect"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
